@@ -1,9 +1,9 @@
 
-# SCANTY ADS
+# SCANTY LABS
 
 ### Software Developer & Technology Creator
 
-SCANTY ADS is a software developer and technology creator from Ghana, exploring software engineering and building digital products.
+SCANTY LABS is a Ghana-based software development brand building digital products, applications, automation systems and innovative technology solutions.
 
 ## About
 
@@ -25,6 +25,8 @@ My work spans:
 | SCANTY CUT | Mobile video-editing application |
 | SCANTY RACE | Mobile racing game |
 | SCANTY MARKET | Online marketplace |
+| SCANTY TOOLS | Collection of online tools |
+| SCANTY FUN | Entertainment hub |
 
 ## Find me online
 
@@ -35,4 +37,4 @@ My work spans:
 
 ---
 
-**SCANTY ADS — Building with technology.**
+**SCANTY LABS — Building software and technology solutions.**
